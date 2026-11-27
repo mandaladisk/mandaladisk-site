@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /_uret/
+
+Sitemap: https://mandaladisk.com/sitemap.xml
