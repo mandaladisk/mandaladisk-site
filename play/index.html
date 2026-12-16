@@ -9,13 +9,19 @@
 <link rel="apple-touch-icon" href="../ortak/simge-180.png">
 <style>
 html,body{margin:0;height:100%;background:#0f1418;color:#f2ead8;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:32px 20px;box-sizing:border-box;text-align:center}
+main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;padding:32px 20px;box-sizing:border-box;text-align:center}
 img.simge{width:132px;height:132px;border-radius:28px;box-shadow:0 8px 28px rgba(0,0,0,.5)}
 h1{margin:0;font-size:28px;letter-spacing:.5px}
 p{margin:0;opacity:.85;font-size:16px;line-height:1.45}
-a.dugme{display:inline-block;background:#01875f;color:#fff;text-decoration:none;font-size:20px;font-weight:700;padding:18px 34px;border-radius:14px;box-shadow:0 6px 18px rgba(1,135,95,.35)}
-a.dugme:active{transform:scale(.98)}
-.yakinda{display:inline-block;background:#2a3138;color:#b9c0c6;font-size:20px;font-weight:700;padding:18px 34px;border-radius:14px;box-shadow:none;cursor:default}
+.rozet{display:block;line-height:0}
+.rozet img{height:64px;width:auto}
+.rozet.play img{height:94px;margin:-15px 0}
+.yakinda{display:flex;flex-direction:column;align-items:center;gap:6px}
+.yakinda small{font-size:13px;opacity:.75;letter-spacing:.04em}
+.apple{display:inline-flex;align-items:center;gap:10px;box-sizing:border-box;height:64px;padding:0 20px 0 16px;background:#000;border:1.5px solid #a6a6a6;border-radius:12px;color:#fff;text-align:left}
+.apple svg{width:34px;height:34px;flex:none}
+.apple span small{display:block;font-size:12px;line-height:1.1;opacity:1;letter-spacing:0}
+.apple span b{display:block;font-size:26px;line-height:1.05;font-weight:600;letter-spacing:-.3px}
 a.site{color:#c9b98f;font-size:14px}
 </style>
 </head>
@@ -24,10 +30,11 @@ a.site{color:#c9b98f;font-size:14px}
 <img class="simge" src="../ortak/simge.webp" alt="Mandala Disk">
 <h1>Mandala Disk</h1>
 <p>Dönen diske mızrak at, karpuzu parçala!<br>Spin, throw, slice!</p>
-<a class="dugme" href="https://play.google.com/store/apps/details?id=com.mandaladisk.oyun">▶ Google Play'de aç</a>
-<p>Open on Google Play</p>
-<span class="dugme yakinda" aria-disabled="true">App Store — yakında</span>
-<p>Coming soon to the App Store</p>
+<a class="rozet play" href="https://play.google.com/store/apps/details?id=com.mandaladisk.oyun"><img src="https://play.google.com/intl/en_us/badges/static/images/badges/tr_badge_web_generic.png" alt="Google Play'den alın"></a>
+<div class="yakinda">
+<span class="apple" role="img" aria-label="Yakında App Store'da"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Yakında</small><b>App Store</b></span></span>
+<small>Coming soon to the App Store</small>
+</div>
 <a class="site" href="../">mandaladisk.com</a>
 </main>
 </body>
